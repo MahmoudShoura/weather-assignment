@@ -1,0 +1,39 @@
+<!-- <div class="col-lg-4 col-md-6 mb-4">
+  <div class="forecast-card p-4 rounded-3 bg-custom text-white h-100">
+    <div class="d-flex justify-content-between mb-2">
+      <div>weekday</div>
+      <div>15 june</div>
+    </div>
+    <div>location name</div>
+    <div class="d-flex flex-column align-items-start">
+      <div class="fs-1">
+        <span id="todayTemp">maxtemp_c </span><sup>o</sup>C
+      </div>
+      <div class="fs-5">
+        <span id="todayTemp">mintemp_c </span><sup>o</sup>C
+      </div>
+
+      <div class="">
+        <img
+          src="https://cdn.weatherapi.com/weather/64x64/day/113.png"
+          alt=""
+          class="w-100"
+        />
+      </div>
+
+      <div class="text-primary order-3" id="todayCondition">condition.text</div>
+    </div>
+    <img src="./images/icon-umberella@2x.png" class="w-20 me-1" alt="" /><span
+      id="humidity"
+      >20%</span
+    >
+    <img src="./images/icon-wind@2x.png" class="w-20 me-1" alt="" /><span
+      id="wind-speed"
+      >18km/h</span
+    >
+    <img src="./images/icon-compass@2x.png" class="w-20 me-1" alt="" /><span
+      id="wind-dir"
+      >East</span
+    >
+  </div>
+</div> -->

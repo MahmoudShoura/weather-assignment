@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1e202b;
+  font-family: "Roboto", "Open Sans", sans-serif;
+}
+
+nav {
+  background-color: #1e202b;
+}
+
+.site-title {
+  font-size: 1rem;
+}
+
+.color-F-gray {
+  color: #bfc1c8;
+}
+
+.site-description {
+  color: #bfc1c8;
+  font-size: 0.7rem;
+}
+.logo-type {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.hero-section {
+  min-height: 50vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("../images/banner.jpg");
+  background-position: center;
+  background-size: cover;
+  padding-bottom: 130px;
+}
+
+#findLocation {
+  padding: 15px 30px;
+  background: rgb(30, 32, 43);
+  border-radius: 3rem;
+  border-color: transparent;
+  color: white;
+}
+#find {
+  border-radius: 3rem;
+  padding: 10px 40px;
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+#findLocation::placeholder {
+  color: gray;
+  font-weight: lighter;
+}
+.input-group > .form-control:focus {
+  z-index: 0;
+  box-shadow: none;
+}
+#cards {
+  transform: translateY(-120px);
+}
+footer {
+  background-color: #262936;
+  padding: 40px 0;
+}
+.bg-heading {
+  background-color: #2d303d;
+}
+.w-20 {
+  width: 20px;
+}
+.bg-custom {
+  background-color: #323544;
+}
+.bg-custom-two {
+  background-color: #262936;
+}
+
+.forcast-header {
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.navbar-nav .nav-link {
+  padding: 1px 20px !important;
+  color:white;
+  border: 2px solid transparent !important;
+  border-radius: 20px !important;
+  transition: all 0.3s ease-in-out;
+}
+.navbar-nav .nav-link.active {
+  color: #009ad8;
+  padding: 1px 20px  !important;
+  border: 2px solid #009ad8 !important;
+  border-radius: 20px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #009ad8;
+  border: 2px solid #009ad8 !important;
+  border-radius: 20px !important;
+  padding: 1px 20px !important;
+}
+
+.forecast-card {
+  padding: 0px 0px 24px;
+}
+.rounded-right {
+  border-top-right-radius: 10px !important;
+}
+
+.rounded-left {
+  border-top-left-radius: 10px !important;
+}
+
+.border-none {
+  border-radius: 0 !important;
+}
+
+.bigFont {
+  font-size: 6rem !important;
+  font-weight: 700;
+}
+
+.smallFont {
+  font-size: 1rem !important;
+  font-weight: 500;
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark p-5">
+      <div class="container w-75">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="./images/logo@2x.png"
+            alt="Logo"
+            width="64"
+            height="38"
+            class="me-2"
+          />
+          <div class="logo-type">
+            <h1 class="site-title mb-0">Weather</h1>
+            <p class="site-description mt-0 mb-0">tagline goes here</p>
+          </div>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link ms-2" href="#">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link ms-2" href="#">Live cameras</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link ms-2" href="#">Photos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link ms-2" href="">Contacts</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <div
+        class="hero-section d-flex justify-content-center align-items-center"
+      >
+        <div class="container w-75 input-group position-relative mt-2">
+          <input
+            type="text"
+            class="w-100"
+            placeholder="Find your Location..."
+            id="findLocation"
+          />
+          <button class="btn btn-primary me-2" type="button" id="find">
+            Find
+          </button>
+        </div>
+      </div>
+
+      <!-- Cards Section -->
+      <section id="cards" class="">
+        `
+        <div class="container w-75">
+          <div class="row g-0" id="row-data"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-white text-center">
+      <p class="mb-0">WeatherApp © 2024. All Rights Reserved.</p>
+    </footer>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
