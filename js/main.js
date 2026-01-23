@@ -57,7 +57,7 @@ function displayData(weatherData) {
                       forecastArr[i].day.maxtemp_c
                     } </span><sup>o</sup>C
                   </div>
-                  <div class="fs-5 ${i == 0 ? "d-none" : "d-block order-2 smallFont color-F-gray"}">
+                  <div class="mb-4 fs-5 ${i == 0 ? "d-none" : "d-block order-2 smallFont color-F-gray"}">
                     <span id="todayTemp">${
                       forecastArr[i].day.mintemp_c
                     } </span><sup>o</sup>C
@@ -71,7 +71,7 @@ function displayData(weatherData) {
                     />
                   </div>
 
-                  <div class=" ps-4 pb-3 text-primary order-3" id="todayCondition">
+                  <div class=" ps-4 fs-4 pb-4 text-primary order-3" id="todayCondition">
                     ${forecastArr[i].day.condition.text}
                   </div>
                 </div class= "">${
